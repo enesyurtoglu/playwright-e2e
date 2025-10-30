@@ -20,7 +20,7 @@ test('get started link', async ({ page }) => {
   })
 });
 
-test.only ('Validate Wiki Search', async({ page }) => {
+test ('Validate Wiki Search', async({ page }) => {
   await page.goto('https://www.wikipedia.org/');
   await page.locator('#searchInput').fill('Playwright');
   await page.locator('.pure-button-primary-progressive').click();
